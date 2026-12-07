@@ -1,0 +1,10 @@
+{
+  "name": "qualify-first",
+  "version": "1.0.0",
+  "description": "Qualify a software project before writing code: batched questions, FACT/ASSUMPTION/REC tags, ADRs, risk register, MoSCoW, delivery plan and a build gate you control.",
+  "author": { "name": "Tak-ai1", "url": "https://github.com/Tak-ai1" },
+  "homepage": "https://github.com/Tak-ai1/qualify-first",
+  "repository": "https://github.com/Tak-ai1/qualify-first",
+  "license": "MIT",
+  "keywords": ["planning", "requirements", "adr", "architecture", "risk-register", "moscow", "spec-driven-development", "discovery"]
+}

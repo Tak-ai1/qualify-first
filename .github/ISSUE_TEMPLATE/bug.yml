@@ -1,0 +1,22 @@
+name: 🐞 Claude didn't follow the skill
+description: A rule was ignored or misapplied
+labels: [bug]
+body:
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+      description: Your prompt, and the phase you were in.
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What Claude did
+      description: Which rule was broken (gate, tags, batch order, summary…), with an excerpt.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version and model

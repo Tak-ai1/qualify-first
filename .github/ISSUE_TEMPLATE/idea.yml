@@ -1,0 +1,14 @@
+name: 💡 Idea or new template
+description: Suggest a rule, a phase tweak, a template or an example
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Which problem it solves

@@ -1,0 +1,13 @@
+{
+  "name": "qualify-first",
+  "owner": { "name": "Tak-ai1", "url": "https://github.com/Tak-ai1" },
+  "plugins": [
+    {
+      "name": "qualify-first",
+      "source": "./",
+      "description": "Senior-consultant discovery before any code: questions, ADRs, risks, MoSCoW, delivery plan, build gate.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

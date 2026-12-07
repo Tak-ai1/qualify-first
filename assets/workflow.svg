@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2070" height="940" viewBox="0 0 2070 940">
+<rect width="100%" height="100%" fill="#ffffff" rx="18"/>
+<ellipse cx="135" cy="220" rx="95" ry="45" fill="#e9ecef"/>
+<ellipse cx="133.6" cy="221.2" rx="94.4" ry="44.2" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="135.6" cy="220.1" rx="94.5" ry="45.7" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="280" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M296.7,170.1 L424.5,170.4 Q440,170 440.9,185.3 L439.6,254.6 Q440,270 424.6,268.8 L296.5,269.9 Q280,270 281.2,254.9 L278.9,186.0 Q280,170 297.2,170.5" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M296.4,170.2 L425.2,171.1 Q440,170 439.6,185.5 L440.9,253.5 Q440,270 423.0,269.4 L295.8,269.4 Q280,270 281.2,254.2 L280.6,187.1 Q280,170 294.8,169.4" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="474" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M490.2,170.0 L617.8,169.1 Q634,170 635.1,184.8 L633.6,253.6 Q634,270 618.5,271.2 L490.0,269.1 Q474,270 473.7,253.4 L473.6,185.8 Q474,170 489.5,170.1" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.3,169.3 L619.1,169.9 Q634,170 635.0,186.4 L634.4,254.0 Q634,270 618.0,270.5 L491.2,269.7 Q474,270 474.6,253.3 L474.2,185.6 Q474,170 489.5,169.7" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M442,220 L470,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M457.4,226.1 L470,220 L457.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="668" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M684.8,171.1 L810.9,170.9 Q828,170 826.8,185.7 L827.0,252.8 Q828,270 813.4,269.2 L684.4,269.0 Q668,270 667.9,254.3 L667.0,187.2 Q668,170 685.1,171.1" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M685.1,171.1 L812.7,169.4 Q828,170 826.6,185.3 L826.8,252.6 Q828,270 812.3,269.2 L684.7,270.0 Q668,270 668.5,253.3 L669.1,185.3 Q668,170 683.6,171.1" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M636,220 L664,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M651.4,226.1 L664,220 L651.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="862" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M876.9,170.0 L1004.6,171.2 Q1022,170 1022.4,187.2 L1020.7,255.1 Q1022,270 1005.1,271.3 L878.2,270.5 Q862,270 861.3,253.2 L861.2,186.2 Q862,170 876.7,170.8" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878.6,170.6 L1006.0,168.7 Q1022,170 1020.9,187.2 L1021.0,254.5 Q1022,270 1007.1,268.7 L879.1,271.0 Q862,270 863.4,255.3 L862.7,185.8 Q862,170 877.3,170.6" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M830,220 L858,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M845.4,226.1 L858,220 L845.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1056" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M1073.1,169.7 L1199.3,169.7 Q1216,170 1217.1,186.2 L1215.6,254.3 Q1216,270 1200.7,269.5 L1072.6,269.8 Q1056,270 1055.2,253.5 L1057.4,187.4 Q1056,170 1072.4,171.0" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1073.2,169.2 L1200.4,169.0 Q1216,170 1216.0,186.2 L1216.8,255.2 Q1216,270 1199.9,269.1 L1071.9,269.1 Q1056,270 1056.5,254.1 L1056.2,186.0 Q1056,170 1072.7,169.6" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M1024,220 L1052,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1039.4,226.1 L1052,220 L1039.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1250" y="170" width="160" height="100" rx="16" fill="#a5d8ff"/>
+<path d="M1266.7,168.7 L1393.4,170.1 Q1410,170 1409.2,186.6 L1409.4,253.3 Q1410,270 1394.4,269.8 L1264.8,270.8 Q1250,270 1250.9,255.2 L1251.1,186.5 Q1250,170 1267.3,168.7" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1266.7,170.3 L1394.6,171.1 Q1410,170 1408.7,185.0 L1408.8,252.9 Q1410,270 1392.8,268.6 L1266.3,271.2 Q1250,270 1249.1,253.0 L1249.2,186.5 Q1250,170 1265.3,169.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M1218,220 L1246,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1233.4,226.1 L1246,220 L1233.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232,220 L276,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M263.4,226.1 L276,220 L263.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1575,140 L1690,220 L1575,300 L1460,220 Z" fill="#ffec99"/>
+<path d="M1576.4,139.8 L1690.5,220.8 L1574.7,299.8 L1458.8,219.2 Z" stroke="#e8590c" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1576.1,141.7 L1688.7,221.5 L1575.0,298.6 L1459.0,220.4 Z" stroke="#e8590c" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M1414,220 L1462,220" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1449.4,226.1 L1462,220 L1449.4,213.9" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1810" y="170" width="200" height="100" rx="16" fill="#b2f2bb"/>
+<path d="M1825.1,168.8 L1993.4,170.4 Q2010,170 2010.2,185.9 L2011.4,252.8 Q2010,270 1993.8,269.5 L1824.6,268.6 Q1810,270 1809.8,252.9 L1809.3,187.2 Q1810,170 1826.8,170.7" stroke="#2f9e44" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1825.8,171.0 L1995.3,170.8 Q2010,170 2010.5,186.2 L2009.6,253.7 Q2010,270 1994.0,270.0 L1826.2,270.6 Q1810,270 1810.5,254.4 L1810.6,187.1 Q1810,170 1827.0,171.4" stroke="#2f9e44" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M1692,220 L1806,220" stroke="#2f9e44" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1793.4,226.1 L1806,220 L1793.4,213.9" stroke="#2f9e44" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765,276 L765,350" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M758.9,337.4 L765,350 L771.1,337.4" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="310" y="420" width="300" height="110" rx="16" fill="#d0bfff"/>
+<path d="M325.8,420.0 L595.3,421.3 Q610,420 609.6,434.8 L609.6,515.1 Q610,530 594.6,530.7 L327.3,530.8 Q310,530 309.2,513.3 L310.8,434.9 Q310,420 327.2,420.8" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326.4,420.6 L594.1,419.8 Q610,420 611.0,436.2 L611.0,513.4 Q610,530 594.5,529.8 L325.7,529.1 Q310,530 310.2,513.2 L311.1,436.9 Q310,420 325.5,420.5" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="680" y="420" width="300" height="110" rx="16" fill="#d0bfff"/>
+<path d="M697.1,418.9 L963.5,421.2 Q980,420 978.6,435.0 L979.7,512.7 Q980,530 964.5,531.1 L695.1,529.2 Q680,530 681.3,514.6 L679.1,434.9 Q680,420 696.4,418.6" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M696.9,420.3 L964.7,419.0 Q980,420 979.5,436.6 L981.3,514.1 Q980,530 964.2,530.8 L696.6,530.7 Q680,530 680.3,512.9 L678.7,436.3 Q680,420 695.2,420.2" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M614,475 L676,475" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M663.4,481.1 L676,475 L663.4,468.9" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1050" y="420" width="300" height="110" rx="16" fill="#d0bfff"/>
+<path d="M1065.3,419.2 L1334.3,420.4 Q1350,420 1350.9,435.3 L1351.1,512.7 Q1350,530 1334.5,529.7 L1066.8,530.4 Q1050,530 1050.9,512.9 L1051.2,436.0 Q1050,420 1066.9,419.8" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1067.0,420.8 L1334.6,421.1 Q1350,420 1351.0,435.1 L1350.6,513.0 Q1350,530 1333.0,531.3 L1067.3,528.8 Q1050,530 1048.8,513.3 L1051.2,437.0 Q1050,420 1067.3,419.4" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M984,475 L1046,475" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1033.4,481.1 L1046,475 L1033.4,468.9" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1310,534 Q830,666 350,534" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M363.8,531.5 L350,534 L360.5,543.2" stroke="#6741d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="130" y="700" width="1560" height="190" rx="16" fill="#f8f9fa"/>
+<path d="M145.2,698.7 L1673.9,700.2 Q1690,700 1689.0,715.5 L1689.9,873.2 Q1690,890 1672.8,888.7 L144.9,890.4 Q130,890 129.9,874.9 L130.6,716.0 Q130,700 146.6,699.7" stroke="#868e96" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M146.3,701.3 L1674.8,701.3 Q1690,700 1690.6,716.3 L1690.8,873.1 Q1690,890 1672.8,890.6 L146.4,889.8 Q130,890 130.1,873.7 L130.0,714.9 Q130,700 144.8,698.8" stroke="#868e96" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.55"/>
+<path d="M1200,536 L1200,694" stroke="#868e96" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1193.9,681.4 L1200,694 L1206.1,681.4" stroke="#868e96" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="760" width="270" height="105" rx="16" fill="#ffec99"/>
+<path d="M175.6,759.6 L413.2,760.4 Q430,760 429.0,774.7 L428.6,849.9 Q430,865 415.0,863.7 L176.8,864.5 Q160,865 159.7,850.1 L160.8,774.6 Q160,760 177.4,759.2" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176.4,759.8 L412.7,759.1 Q430,760 430.7,776.7 L429.3,850.0 Q430,865 414.9,864.5 L175.9,864.4 Q160,865 159.3,850.1 L161.0,776.5 Q160,760 176.0,761.0" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="460" y="760" width="270" height="105" rx="16" fill="#a5d8ff"/>
+<path d="M476.9,760.9 L714.7,761.3 Q730,760 730.5,775.4 L730.6,848.5 Q730,865 715.0,864.1 L477.0,865.4 Q460,865 460.9,848.9 L460.8,776.9 Q460,760 474.7,759.2" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M475.1,758.7 L714.2,760.9 Q730,760 730.4,777.0 L731.0,849.9 Q730,865 713.2,865.2 L475.9,864.7 Q460,865 460.1,849.7 L460.0,775.7 Q460,760 476.0,759.3" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="760" y="760" width="270" height="105" rx="16" fill="#ffc9c9"/>
+<path d="M776.6,760.8 L1013.4,759.3 Q1030,760 1030.3,776.1 L1031.2,849.2 Q1030,865 1013.5,865.3 L776.2,865.4 Q760,865 760.2,848.1 L759.2,774.9 Q760,760 775.5,760.4" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M777.0,760.4 L1013.7,759.6 Q1030,760 1029.7,775.0 L1029.0,847.7 Q1030,865 1013.9,864.7 L774.9,865.4 Q760,865 759.7,848.9 L758.9,777.0 Q760,760 775.4,759.4" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="1060" y="760" width="270" height="105" rx="16" fill="#96f2d7"/>
+<path d="M1074.9,759.2 L1313.8,759.2 Q1330,760 1330.3,776.2 L1330.7,849.8 Q1330,865 1314.0,866.0 L1076.5,863.9 Q1060,865 1060.3,849.7 L1061.1,776.2 Q1060,760 1077.3,759.4" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1077.4,758.7 L1312.9,759.5 Q1330,760 1331.0,777.1 L1330.6,849.1 Q1330,865 1313.3,865.1 L1076.8,864.1 Q1060,865 1060.9,849.5 L1060.2,777.3 Q1060,760 1075.5,758.7" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<rect x="1360" y="760" width="270" height="105" rx="16" fill="#ffd8a8"/>
+<path d="M1376.7,760.0 L1614.3,760.5 Q1630,760 1630.5,774.7 L1630.6,850.3 Q1630,865 1615.0,865.5 L1376.2,864.2 Q1360,865 1360.4,849.2 L1359.8,774.7 Q1360,760 1377.0,760.4" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1377.3,759.5 L1614.7,761.2 Q1630,760 1630.2,776.3 L1629.2,848.3 Q1630,865 1613.9,864.8 L1374.7,865.2 Q1360,865 1360.8,850.0 L1358.8,775.5 Q1360,760 1376.3,759.8" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<ellipse cx="1885" cy="795" rx="85" ry="55" fill="#e9ecef"/>
+<ellipse cx="1884.5" cy="794.4" rx="83.8" ry="54.6" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1884.8" cy="795.4" rx="85.0" ry="55.1" stroke="#1e1e1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+<path d="M1796,795 L1694,795" stroke="#1971c2" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1706.6,788.9 L1694,795 L1706.6,801.1" stroke="#1971c2" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50.0" y="74.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" fill="#6741d9" text-anchor="start">qualify-first — understand, decide, then build</text>
+<text x="50.0" y="109.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#495057" text-anchor="start">A senior-consultant workflow for Claude Code: no code until the project is qualified.</text>
+<text x="135.0" y="214.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle" font-weight="700">Idea or</text>
+<text x="135.0" y="239.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle">vague request</text>
+<text x="360.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">1 · Framing</text>
+<text x="360.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">why · who · done</text>
+<text x="554.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">2 · Audit</text>
+<text x="554.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">what exists</text>
+<text x="748.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">3 · Options</text>
+<text x="748.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">ideas, scored</text>
+<text x="942.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">4 · Priorities</text>
+<text x="942.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">MoSCoW</text>
+<text x="1136.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">5 · Architecture</text>
+<text x="1136.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">design + ADRs</text>
+<text x="1330.0" y="214.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle" font-weight="700">6 · Delivery plan</text>
+<text x="1330.0" y="237.1" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1e1e1e" text-anchor="middle">increments</text>
+<text x="1575.0" y="204.3" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle" font-weight="700">🔒 Gate</text>
+<text x="1575.0" y="225.5" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">"QUALIFIED —</text>
+<text x="1575.0" y="246.8" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1e1e1e" text-anchor="middle">start the build"</text>
+<text x="1910.0" y="214.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle" font-weight="700">Build</text>
+<text x="1910.0" y="239.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle">I0 → I1 → I2…</text>
+<text x="1749.0" y="209.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#2f9e44" text-anchor="middle">you say it</text>
+<text x="1910.0" y="299.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#2f9e44" text-anchor="middle">each increment has testable</text>
+<text x="1910.0" y="319.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#2f9e44" text-anchor="middle">exit criteria, validated by you</text>
+<text x="1575.0" y="325.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#e8590c" text-anchor="middle">nothing gets built</text>
+<text x="1575.0" y="345.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#e8590c" text-anchor="middle">before this phrase</text>
+<text x="310.0" y="378.9" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#6741d9" text-anchor="start">Every phase runs the same loop</text>
+<text x="460.0" y="450.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">① Ask a batch</text>
+<text x="460.0" y="470.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">5–8 questions, numbered Q1.1…</text>
+<text x="460.0" y="490.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">interactive menu, recommended</text>
+<text x="460.0" y="510.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">option first</text>
+<text x="830.0" y="460.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">② Record the answers</text>
+<text x="830.0" y="480.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">✅ answered  ⚠️ to clarify  ❓ open</text>
+<text x="830.0" y="500.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">vague or conflicting → follow-up</text>
+<text x="1200.0" y="460.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">③ Update the files</text>
+<text x="1200.0" y="480.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">phase file → risks → ADRs</text>
+<text x="1200.0" y="500.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">→ summary → "Files updated: …"</text>
+<text x="830.0" y="589.6" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#6741d9" text-anchor="middle">next batch, until the phase is validated</text>
+<text x="150.0" y="732.9" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#495057" text-anchor="start">qualification/  — living Markdown files, reviewable in any PR</text>
+<text x="295.0" y="797.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">00-summary.md</text>
+<text x="295.0" y="817.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">progress · D-NN decisions</text>
+<text x="295.0" y="837.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">OQ-NN open questions</text>
+<text x="595.0" y="797.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">0N-phase.md</text>
+<text x="595.0" y="817.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">Q&amp;A blocks</text>
+<text x="595.0" y="837.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">phase summary sheet</text>
+<text x="895.0" y="797.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">risks.md</text>
+<text x="895.0" y="817.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">R-NNN · P × I</text>
+<text x="895.0" y="837.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">criticality ≥ 15 watched</text>
+<text x="1195.0" y="797.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">adr/ADR-NNN.md</text>
+<text x="1195.0" y="817.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">one decision per file</text>
+<text x="1195.0" y="837.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">≥ 2 options compared</text>
+<text x="1495.0" y="797.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle" font-weight="700">Every claim tagged</text>
+<text x="1495.0" y="817.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">[FACT]  [ASSUMPTION]</text>
+<text x="1495.0" y="837.7" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">[REC]</text>
+<text x="1885.0" y="789.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle" font-weight="700">New</text>
+<text x="1885.0" y="814.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1e1e1e" text-anchor="middle">session</text>
+<text x="1860.0" y="874.3" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1971c2" text-anchor="middle">reads 00-summary.md first,</text>
+<text x="1860.0" y="893.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1971c2" text-anchor="middle">resumes where it stopped</text>
+</svg>

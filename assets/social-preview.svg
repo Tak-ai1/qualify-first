@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0a1f"/>
+      <stop offset="0.55" stop-color="#1b1140"/>
+      <stop offset="1" stop-color="#2a0f3d"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="0.5" stop-color="#f0abfc"/>
+      <stop offset="1" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="80" y="118" font-size="26" fill="#a78bfa" letter-spacing="6" font-weight="600">A SKILL FOR CLAUDE CODE</text>
+    <text x="76" y="236" font-size="128" font-weight="800" fill="url(#title)" letter-spacing="-3">qualify-first</text>
+    <text x="80" y="302" font-size="40" fill="#ede9fe" font-weight="600">Understand, decide, then build.</text>
+    <text x="80" y="352" font-size="26" fill="#c4b5fd">Senior-consultant discovery before any code: questions, ADRs,</text>
+    <text x="80" y="388" font-size="26" fill="#c4b5fd">risk register, MoSCoW, delivery plan, and a gate you control.</text>
+
+    <!-- phase chips -->
+    <g font-size="20" font-weight="600">
+      <rect x="80" y="450" width="128" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="144" y="481" text-anchor="middle" fill="#e0e7ff">Framing</text>
+      <rect x="222" y="450" width="104" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="274" y="481" text-anchor="middle" fill="#e0e7ff">Audit</text>
+      <rect x="340" y="450" width="120" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="400" y="481" text-anchor="middle" fill="#e0e7ff">Options</text>
+      <rect x="474" y="450" width="122" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="535" y="481" text-anchor="middle" fill="#e0e7ff">MoSCoW</text>
+      <rect x="610" y="450" width="104" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="662" y="481" text-anchor="middle" fill="#e0e7ff">ADRs</text>
+      <rect x="728" y="450" width="96" height="48" rx="24" fill="#312e81" stroke="#818cf8"/>
+      <text x="776" y="481" text-anchor="middle" fill="#e0e7ff">Plan</text>
+      <text x="846" y="482" fill="#fcd34d" font-size="30">→</text>
+      <rect x="888" y="444" width="246" height="60" rx="30" fill="#422006" stroke="#fbbf24" stroke-width="2"/>
+      <text x="1011" y="482" text-anchor="middle" fill="#fde68a" font-size="21">🔓 QUALIFIED — build</text>
+    </g>
+
+    <!-- tags -->
+    <g font-size="20" font-family="Consolas, 'Cascadia Mono', Menlo, monospace" font-weight="700">
+      <text x="80" y="574" fill="#86efac">[FACT]</text>
+      <text x="178" y="574" fill="#fcd34d">[ASSUMPTION]</text>
+      <text x="340" y="574" fill="#f9a8d4">[REC]</text>
+    </g>
+    <text x="1200" y="574" text-anchor="end" font-size="20" fill="#8b80b8">MIT · works in any repo, any stack</text>
+  </g>
+</svg>
